@@ -1,3 +1,2 @@
-# Technical Evaluation 2026
-
-Fork this repository, make any changes and submit a pull request. Simple task.
+Hihi is it do this like this?
+not familiar with github also...
